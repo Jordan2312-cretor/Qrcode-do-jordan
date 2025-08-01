@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt‑BR">
+<head>
+  <meta charset="UTF‑8" />
+  <meta name="viewport" content="width=device‑width, initial‑scale=1.0"/>
+  <title>Lojinha do Jordan 🎮</title>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="https://unpkg.com/canvas-qrcode-logo/build/qrcode.min.js"></script>
+  <script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Roboto',sans-serif; background: linear-gradient(135deg,#1a1a2e,#16213e); color:#fff; }
+    header { background:#0f3460; padding:20px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.3); }
+    .logo-container { display:flex; align-items:center; justify-content:center; gap:15px; }
+    .logo-img { width:50px; height:50px; border-radius:50%; object-fit:cover; box-shadow:0 0 5px #00f5d4; }
+    header h1 { margin:0; font-family:'Orbitron',sans-serif; font-size:2.5em; color:#00f5d4; letter-spacing:2px; }
+    .container { max-width:600px; margin:30px auto; background:#1a1a2e; padding:25px; border-radius:10px; box-shadow:0 8px 20px rgba(0,0,0,0.4); }
+    h2 { text-align:center; font-size:1.6em; color:#f0f0f0; margin-bottom:20px; }
+    label { font-weight:bold; display:block; margin:10px 0 5px; }
+    select, button { width:100%; padding:12px; border:none; border-radius:5px; margin-bottom:15px; font-size:1em; }
+    select { background:#0f3460; color:#fff; }
+    button { background:#00f5d4; color:#0f3460; font-weight:bold; cursor:pointer; transition:all .3s ease; }
+    button:hover { background:#00c9a7; }
+    #qrcode, #qrcode-svg { text-align:center; margin-top:20px; animation:fadeIn .5s ease-in-out; }
+    #reader { width:100%; margin-top:30px; }
+    @keyframes fadeIn { from { opacity:0; transform:scale(.95); } to { opacity:1; transform:scale(1); } }
+    footer { text-align:center; color:#aaa; margin-top:40px; padding-bottom:20px; font-size:.9em; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="img/17068883-logotipo-de-mascote-ninja-escuro-para-jogos-de-esportes-de-equipe-vetor.jpg" alt="Logo do Jordan" class="logo-img">
+    <h1>𝙻𝙾𝙶𝙸𝙽𝙷𝙰 𝙳𝙾 𝙹𝙾𝚁𝙳𝙰𝙽</h1>
+  </div>
+</header>
+
+<div class="container">
+  <h2>Escolha seu Gift Card 🎁</h2>
+  <label for="game">Jogo:</label>
+  <select id="game">
+    <option>League of Legends</option><option>Free Fire</option><option>PlayStation Store</option><option>Xbox Live</option><option>Steam</option>
+  </select>
+  <label for="value">Valor:</label>
+  <select id="value"><option value="20">R$ 20</option><option value="50">R$ 50</option><option value="100">R$ 100</option></select>
+  <button onclick="gerarQRCode()">Gerar QR Code colorido com logo</button>
+  <div id="qrcode"></div>
+  <div id="qrcode-svg"></div>
+  
+  <h2>📷 Leitor de QR Code</h2>
+  <div id="reader"></div>
+</div>
+
+<footer>© 2025 Lojinha do Jordan – Todos os direitos reservados</footer>
+
+<script>
+  function gerarQRCode() {
+    const game = encodeURIComponent(document.getElementById('game').value);
+    const value = document.getElementById('value').value;
+    const url = `https://pagamento.exemplo.com/?jogo=${game}&valor=${value}`;
+    document.getElementById('qrcode').innerHTML = '';
+    document.getElementById('qrcode-svg').innerHTML = '';
+
+   QRCodeWithLogo.toCanvas({
+  canvas: undefined,
+  content: url,
+  width: 250,
+  logo: {
+    src: "logo-jordan.png",
+    logoSize: 0.2 // proporção (20%)
+  },
+  nodeQrCodeOptions: {
+    color: {
+      dark: "#00f5d4",
+      light: "#1a1a2e"
+    }
+  }
+}).then(canvas => {
+  document.getElementById('qrcode').appendChild(canvas);
+}).catch(err => {
+  console.error("Erro ao gerar QR Code:", err);
+});
+
+
+    // Gera SVG
+    QRCode.toString(url, { type: 'svg', color: { dark: '#00f5d4', light: '#1a1a2e' }, errorCorrectionLevel: 'H' }, function(err, svg) {
+      if (!err) {
+        document.getElementById('qrcode-svg').innerHTML = svg;
+      }
+    });
+  }
+
+  // Inicializa leitor com html5‑qrcode
+  const html5QrcodeScanner = new Html5Qrcode.Scanner('reader', { fps:10, qrbox:250 });
+  html5QrcodeScanner.render(decodedText => {
+    alert('QR Code lido: ' + decodedText);
+  }, err => {
+    console.warn('Scan error', err);
+  });
+</script>
+
+</body>
+</html>
