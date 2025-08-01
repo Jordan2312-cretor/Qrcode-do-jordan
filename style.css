@@ -1,14 +1,55 @@
-.logo-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
+body {
+  background-color: #fff8e1; /* amarelo claro */
+  scroll-behavior: smooth; /* rolamento suave */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow-x: hidden;
 }
 
-.logo-img {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 0 5px #00f5d4;
+/* Navbar amarelo e texto vermelho já inline no html */
+
+.lanche-card {
+  box-shadow: 0 3px 10px rgba(255, 51, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.4s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.lanche-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 51, 0, 0.7);
+  border-color: #ff3300;
+}
+
+/* Carousel legenda personalizada */
+.carousel-caption {
+  text-shadow: 6px 2px 5px #880000cc;
+}
+
+/* Scroll backdrop effect */
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 204, 0, 0.6), transparent 80%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 9999;
+}
+
+body.scrolled::before {
+  opacity: 1;
+}
+
+/* Links navbar */
+.nav-link {
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #cc0000 !important;
+  font-weight: 700;
 }
