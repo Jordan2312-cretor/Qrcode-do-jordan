@@ -22,19 +22,22 @@ body {
   border-color: #ff3300;
 }
 
-/* Carousel legenda personalizada */
-.carousel-caption {
-  text-shadow: 6px 2px 5px #880000cc;
+#novidadesCarousel .carousel-item {
+  height: 500px; /* altura desejada */
 }
 
-/* Scroll backdrop effect */
+#novidadesCarousel .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
 
 body::before {
   content: "";
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(255, 204, 0, 0.6), transparent 80%);
+  background: linear-gradient(180deg, rgba(209, 231, 6, 0.6), transparent 80%);
   opacity: 0;
   transition: opacity 0.5s ease;
   z-index: 9999;

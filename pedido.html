@@ -5,21 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Pedido - Meu Lanche Senai</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #fff8e1;
+    }
+
+    h1, h2 {
+      color: #d32f2f;
+      font-weight: bold;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f08e0fd3;
+    }
+    .navbar-brand,
+    .nav-link {
+      color: #ff0000 !important;
+    }
+    .nav-link:hover {
+      color: #f59300d5 !important;
+    }
+
+    /* Botões */
+    .btn-primary {
+      background-color: #d32f2f;
+      border-color: #d32f2f;
+    }
+    .btn-primary:hover {
+      background-color: #ff0000;
+      border-color: #ff0000;
+    }
+
+    /* Form check labels */
+    .form-check-label {
+      font-weight: 500;
+    }
+  </style>
 </head>
 <body>
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <nav class="navbar navbar-expand-lg">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Meu Lanche Senai</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+      <a class="navbar-brand fw-bold" href="index.html">𝙻𝙰𝙽𝙲𝙷𝙴𝚁𝙸𝙰 𝙳𝙾 𝙹𝙾𝚁𝙳𝙰𝙽</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
-          <li class="nav-item"><a class="nav-link" href="cardapio.html">Cardápio</a></li>
-          <li class="nav-item"><a class="nav-link active" href="pedido.html">Pedido</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">𝙸𝙽𝙸́𝙲𝙸𝙾</a></li>
+          <li class="nav-item"><a class="nav-link" href="http://127.0.0.1:5500/card%C3%A1pio.html">𝙲𝙰𝚁𝙳𝙰́𝙿𝙸𝙾</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" href="pedido.html">𝙿𝙴𝙳𝙸𝙳𝙾</a></li>
         </ul>
       </div>
     </div>
@@ -49,7 +85,7 @@
         <label class="form-check-label" for="lanche5">Batata Frita Crocante - R$ 10,00</label>
       </div>
 
-      <button type="button" id="finalizarPedido" class="btn btn-primary">Finalizar Pedido</button>
+      <button type="button" id="finalizarPedido" class="btn btn-primary w-100">Finalizar Pedido</button>
     </form>
 
     <!-- Área para o QR Code -->
@@ -75,7 +111,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- Biblioteca QRCode.js (CDN) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script>
     const precos = {
@@ -93,14 +128,9 @@
         return;
       }
 
-      // Calcula o total
       const total = checkedLanches.reduce((acc, lanche) => acc + precos[lanche], 0).toFixed(2);
-
-      // Dados para o PIX (exemplo estático)
-      // Em uma aplicação real, aqui deveria gerar um código PIX válido para pagamento.
       const pixInfo = `Pagamento PIX - Meu Lanche\nItens: ${checkedLanches.join(', ')}\nTotal: R$ ${total}`;
 
-      // Limpa e gera o QR Code
       const qrCodeContainer = document.getElementById('qrcode');
       qrCodeContainer.innerHTML = "";
       new QRCode(qrCodeContainer, {
@@ -111,7 +141,6 @@
         colorLight: "#ffffff",
       });
 
-      // Exibe modal de confirmação
       const modal = new bootstrap.Modal(document.getElementById('confirmModal'));
       modal.show();
     });

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Meu Lanche Senai</title>
+  <title>𝙻𝙰𝙽𝙲𝙷𝙴𝚁𝙸𝙰 𝙳𝙾 𝙹𝙾𝚁𝙳𝙰𝙽</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
   <style>
     /* Imagens do carrossel menores */
@@ -12,13 +12,14 @@
       object-fit: cover;
       width: 100%;
     }
-    /* Opção para as imagens dos lanches, mantendo proporção e tamanho bom */
+
+    /* Imagens dos lanches */
     .card-img-top {
       height: 200px;
       object-fit: cover;
     }
 
-    /* Efeito hover nos cards dos lanches */
+    /* Efeito hover nos cards */
     .lanche-card {
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       cursor: pointer;
@@ -32,17 +33,17 @@
   </style>
 </head>
 <body>
-  <!-- Navbar sticky -->
+  <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: #ffcc00;">
     <div class="container">
       <a class="navbar-brand fw-bold text-danger" href="index.html">𝙻𝙰𝙽𝙲𝙷𝙴𝚁𝙸𝙰 𝙳𝙾 𝙹𝙾𝚁𝙳𝙰𝙽</a>
-      <button class="navbar-toggler border border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+      <button class="navbar-toggler border border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon text-danger"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto fw-semibold">
           <li class="nav-item"><a class="nav-link text-danger active" href="index.html">𝙸𝙽𝙸𝙲𝙸́𝙾</a></li>
-          <li class="nav-item"><a class="nav-link text-danger" href="cardapio.html">𝙲𝙰𝚁𝙳𝙰́𝙿𝙸𝙾</a></li>
+          <li class="nav-item"><a class="nav-link text-danger" href="cardápio.html">𝙲𝙰𝚁𝙳𝙰́𝙿𝙸𝙾</a></li>
           <li class="nav-item"><a class="nav-link text-danger" href="pedido.html">𝙿𝙴𝙳𝙸𝙳𝙾</a></li>
         </ul>
       </div>
@@ -53,163 +54,236 @@
   <div id="novidadesCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img src="img/novidades.avif" class="d-block w-100" alt="Novidade 1" />
+        <img src="img/mini-lanche.jpg" class="d-block w-100" alt="Novidade 1" />
         <div class="carousel-caption d-none d-md-block bg-danger bg-opacity-75 rounded">
-          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 𝟷: 𝙷𝚊𝚖𝚋𝚞́𝚛𝚐𝚞𝚎𝚛 𝙴𝚜𝚙𝚎𝚌𝚒𝚊𝚕</h5>
-          <p class="text-light">Delicioso hambúrguer artesanal com ingredientes frescos.</p>
+          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 1</h5>
+          <p class="text-light">Delicioso lanche artesanal.</p>
         </div>
       </div>
       <div class="carousel-item">
-        <img src="img/9e1ea13824cf132a3582ef2982d8860f.jpg" class="d-block w-100" alt="Novidade 2" />
+        <img src="img/mini-lanche.jpg" class="d-block w-100" alt="Novidade 2" />
         <div class="carousel-caption d-none d-md-block bg-danger bg-opacity-75 rounded">
-          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 𝟸: 𝙼𝚒𝚕𝚔𝚜𝚑𝚊𝚔𝚎 𝚍𝚎 𝙲𝚑𝚘𝚌𝚘𝚕𝚊𝚝𝚎</h5>
-          <p class="text-light">Sabor intenso para refrescar seu dia.</p>
+          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 2</h5>
+          <p class="text-light">Sabor irresistível.</p>
         </div>
       </div>
       <div class="carousel-item">
-        <img src="img/receita-ceboloni-bacon.webp" class="d-block w-100" alt="Novidade 3" />
+        <img src="img/mini-lanche.jpg" class="d-block w-100" alt="Novidade 3" />
         <div class="carousel-caption d-none d-md-block bg-danger bg-opacity-75 rounded">
-          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 𝟹: 𝙱𝚊𝚝𝚊𝚝𝚊 𝙵𝚛𝚒𝚝𝚊 𝙲𝚛𝚘𝚌𝚊𝚗𝚝𝚎</h5>
-          <p class="text-light">Acompanhamento perfeito para seu lanche.</p>
+          <h5 class="text-warning fw-bold">𝙽𝚘𝚟𝚒𝚍𝚊𝚍𝚎 3</h5>
+          <p class="text-light">Acompanhamento perfeito.</p>
         </div>
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#novidadesCarousel" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" style="filter: invert(100%) sepia(0%) saturate(7500%) hue-rotate(180deg) brightness(100%) contrast(90%)"></span>
+      <span class="carousel-control-prev-icon"></span>
       <span class="visually-hidden">Anterior</span>
     </button>
     <button class="carousel-control-next" type="button" data-bs-target="#novidadesCarousel" data-bs-slide="next">
-      <span class="carousel-control-next-icon" style="filter: invert(100%) sepia(0%) saturate(7500%) hue-rotate(180deg) brightness(100%) contrast(90%)"></span>
+      <span class="carousel-control-next-icon"></span>
       <span class="visually-hidden">Próximo</span>
     </button>
   </div>
 
+  <!-- Lanches -->
   <div class="container my-5">
     <h2 class="mb-4 text-center text-danger fw-bold">𝙻𝚊𝚗𝚌𝚑𝚎𝚜 𝙳𝚒𝚜𝚙𝚘𝚗𝚒́𝚟𝚎𝚒𝚜</h2>
     <div class="row g-4">
 
-      <!-- Vamos gerar os 30 lanches: -->
-      <!-- Note: Troque os src das imagens para os corretos da sua pasta -->
-
+      <!-- Lanche 1 -->
       <div class="col-md-4">
         <div class="card h-100 lanche-card">
-          <img src="img/image1.webp" class="card-img-top" alt="Lanche 1" />
+          <a href="link-do-lanche-1.html">
+            <img src="img/mini-lanche.jpg" class="card-img-top" alt="Lanche 1" />
+          </a>
           <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 1: X-Burger</h5>
-            <p class="card-text">Hambúrguer com queijo, alface, tomate e maionese caseira.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/image2.avif" class="card-img-top" alt="Lanche 2" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 2: X-Salada</h5>
-            <p class="card-text">Hambúrguer, queijo, alface, tomate, cebola e maionese.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/bacon_burger_-_03.webp" class="card-img-top" alt="Lanche 3" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 3: X-Bacon</h5>
-            <p class="card-text">Hambúrguer, bacon crocante, queijo e molho especial.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ... agora lanches 4 até 29: -->
-      
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/image4.jpg" class="card-img-top" alt="Lanche 4" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 4: X-Egg</h5>
-            <p class="card-text">Hambúrguer, ovo frito, queijo, alface e tomate.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/img5.jpeg" class="card-img-top" alt="Lanche 5" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 5: X-Calabresa</h5>
-            <p class="card-text">Hambúrguer com calabresa grelhada e queijo prato.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/Fotos-hamburguer-picanha-bacon-cheddar-alface-tomate-fritas-cerveja999.webp" class="card-img-top" alt="Lanche 6" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 6: X-Frango</h5>
-            <p class="card-text">Hambúrguer de frango, queijo, alface e maionese especial.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Lanches 7 a 29 - exemplos rápidos -->
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/frimesa-receitas-linguica-toscana-com-cebola-caramelizada-11.jpg" class="card-img-top" alt="Lanche 7" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 7: X-Tudo</h5>
-            <p class="card-text">Hambúrguer, ovo, bacon, queijo, alface, tomate e maionese.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/9e1ea13824cf132a3582ef2982d8860f.jpg" class="card-img-top" alt="Lanche 8" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 8: X-Catupiry</h5>
-            <p class="card-text">Hambúrguer, catupiry, queijo e molho especial.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/2Q6Q24J4PBDTPOEAW5DDJI4INA8.avif" class="card-img-top" alt="Lanche 9" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 9: X-Picanha</h5>
-            <p class="card-text">Hambúrguer de picanha, queijo, alface e molho barbecue.</p>
-          </div>
-        </div>
-      </div>
-      
-      <!-- Mais lanches: -->
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/receita-hamburguer-frango-empanado-maionese-leite-alface-bacon6.webp" class="card-img-top" alt="Lanche 10" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 10: X-Frango Empanado</h5>
-            <p class="card-text">Hambúrguer de frango empanado, queijo e molho especial.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Continue assim até o lanche 29... -->
-
-      <!-- Aqui um exemplo genérico para lanches 11 a 29 -->
-      <!-- Você pode repetir ou criar os cards de acordo -->
-      <!-- Exemplo para o lanche 11 -->
-      <div class="col-md-4">
-        <div class="card h-100 lanche-card">
-          <img src="img/9e1ea13824cf132a3582ef2982d8860f.jpg" class="card-img-top" alt="Lanche 11" />
-          <div class="card-body">
-            <h5 class="card-title text-warning">Lanche 11: X-Cheddar</h5>
+            <h5 class="card-title text-warning">Lanche 1: X-Cheddar</h5>
             <p class="card-text">Hambúrguer, cheddar, alface e tomate.</p>
           </div>
         </div>
       </div>
-      <!-- Repita até o lanche 29 -->
+
+      <!-- Lanche 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-2.html">
+            <img src="img/Fotos-hamburguer-picanha-bacon-cheddar-alface-tomate-fritas-cerveja999.webp" class="card-img-top" alt="Lanche 2" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 2: X-Bacon</h5>
+            <p class="card-text">Hambúrguer, bacon, queijo e molho especial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-3.html">
+            <img src="img/bacon_burger_-_03.webp" class="card-img-top" alt="Lanche 3" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 3: X-Frango</h5>
+            <p class="card-text">Filé de frango, queijo, alface e maionese.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 4 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-4.html">
+            <img src="img/image2.avif" class="card-img-top" alt="Lanche 4" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 4: X-Calabresa</h5>
+            <p class="card-text">Hambúrguer de calabresa, queijo e molho barbecue.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 5 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-5.html">
+            <img src="img/receita-hamburguer-frango-empanado-maionese-leite-alface-bacon6.webp" class="card-img-top" alt="Lanche 5" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 5: X-Egg</h5>
+            <p class="card-text">Hambúrguer, ovo, queijo e alface.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 6 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-6.html">
+            <img src="img/113661527777.jpg" class="card-img-top" alt="Lanche 6" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 6: X-Tudo</h5>
+            <p class="card-text">Hambúrguer, ovo, bacon, queijo, calabresa e molho especial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 7 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-7.html">
+            <img src="img/2Q6Q24J4PBDTPOEAW5DDJI4INA8.avif" class="card-img-top" alt="Lanche 7" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 7: X-Mexicano</h5>
+            <p class="card-text">Hambúrguer, cheddar, jalapeños, alface e molho picante.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 8 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-8.html">
+            <img src="img/image0-8-810.webp" class="card-img-top" alt="Lanche 8" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 8: X-Coração</h5>
+            <p class="card-text">Hambúrguer de coração de frango, queijo e molho especial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 9 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-9.html">
+            <img src="img/bacon_burger_-_03.webp" class="card-img-top" alt="Lanche 9" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 9: X-Picanha</h5>
+            <p class="card-text">Hambúrguer de picanha, queijo, alface e tomate.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 10 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-10.html">
+            <img src="img/arquitetos-do-lanche-2022-04.jpg" class="card-img-top" alt="Lanche 10" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 10: X-Frango Crispy</h5>
+            <p class="card-text">Filé de frango empanado, queijo e alface.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 11 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-11.html">
+            <img src="img/receita-hamburguer-frango-empanado-maionese-leite-alface-bacon6.webp" class="card-img-top" alt="Lanche 11" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 11: X-Cheddar Bacon</h5>
+            <p class="card-text">Hambúrguer, cheddar, bacon e alface.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 12 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-12.html">
+            <img src="img/arquitetos-do-lanche-2022-04.jpg" class="card-img-top" alt="Lanche 12" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 12: X-Burger Especial</h5>
+            <p class="card-text">Hambúrguer, bacon, cheddar, ovo e molho especial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 13 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-13.html">
+            <img src="img/frimesa-receitas-linguica-toscana-com-cebola-caramelizada-11.jpg" class="card-img-top" alt="Lanche 13" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 13: X-Burger Duplo</h5>
+            <p class="card-text">Dois hambúrgueres, cheddar, bacon e alface.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 14 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-14.html">
+            <img src="img/bacon_burger_-_03.webp" class="card-img-top" alt="Lanche 14" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 14: X-Especial do Chef</h5>
+            <p class="card-text">Hambúrguer gourmet com ingredientes selecionados.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lanche 15 -->
+      <div class="col-md-4">
+        <div class="card h-100 lanche-card">
+          <a href="link-do-lanche-15.html">
+            <img src="img/image0-8-810.webp" class="card-img-top" alt="Lanche 15" />
+          </a>
+          <div class="card-body">
+            <h5 class="card-title text-warning">Lanche 15: X-Artesanal</h5>
+            <p class="card-text">Hambúrguer artesanal, queijo, alface e molho especial.</p>
+          </div>
+        </div>
+      </div>
 
     </div>
   </div>
@@ -217,4 +291,3 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
-
